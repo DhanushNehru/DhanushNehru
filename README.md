@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=tCiSi9yeeZs"><img width="140px" src="https://i.ytimg.com/vi/tCiSi9yeeZs/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=a0uk-OWLVQU"><img width="140px" src="https://i.ytimg.com/vi/a0uk-OWLVQU/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=a0uk-OWLVQU">Learn System Design in One Video &lpar;Easy to Hard&rpar;</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=tCiSi9yeeZs"><img width="140px" src="https://i.ytimg.com/vi/tCiSi9yeeZs/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=tCiSi9yeeZs">Can Someone Track Your Location With Just a Link?</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=tGIhifIAOHM"><img width="140px" src="https://i.ytimg.com/vi/tGIhifIAOHM/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=tGIhifIAOHM">AI Security Explained in 15 Minutes</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/watch?v=1mFLDK0o7HA">The Reality of Working in Cybersecurity &lpar;What Nobody Tells You&rpar;</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ihU42Mqcs_I"><img width="140px" src="https://i.ytimg.com/vi/ihU42Mqcs_I/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ihU42Mqcs_I">Complete Cybersecurity Roadmap for Beginners | Zero to Hired in 12 Levels</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wMosoAWld3c"><img width="140px" src="https://i.ytimg.com/vi/wMosoAWld3c/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wMosoAWld3c">7 Dumbest Hacks That Actually Worked</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
