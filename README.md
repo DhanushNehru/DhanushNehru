@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=opfv6IKvjxE"><img width="140px" src="https://i.ytimg.com/vi/opfv6IKvjxE/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=0kg13J0k4OE"><img width="140px" src="https://i.ytimg.com/vi/0kg13J0k4OE/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=0kg13J0k4OE">Did AI Just Break Encryption? What Anthropic Actually Found</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=opfv6IKvjxE"><img width="140px" src="https://i.ytimg.com/vi/opfv6IKvjxE/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=opfv6IKvjxE">I Practiced Hacking Every Day. Here&#39;s What Actually Worked</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ZMsPDKSFLXk"><img width="140px" src="https://i.ytimg.com/vi/ZMsPDKSFLXk/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ZMsPDKSFLXk">AI Is Rotting Your Brain 💀 &lpar;Here&#39;s the Science&rpar;</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/watch?v=7mZ9SNmvvMM">The Fun Way to Learn AI &lpar;and Actually Keep Up&rpar;</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=a0uk-OWLVQU"><img width="140px" src="https://i.ytimg.com/vi/a0uk-OWLVQU/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=a0uk-OWLVQU">Learn System Design in One Video &lpar;Easy to Hard&rpar;</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=tCiSi9yeeZs"><img width="140px" src="https://i.ytimg.com/vi/tCiSi9yeeZs/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=tCiSi9yeeZs">Can Someone Track Your Location With Just a Link?</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
