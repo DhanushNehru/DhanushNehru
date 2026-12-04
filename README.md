@@ -98,6 +98,7 @@
 <!-- HASHNODE-BLOG-LIST:END -->
 
 <!-- MEDIUM-BLOG-LIST:START -->
+- [The NSA Says Switch Your Encryption Now. Nobody Will Say Exactly Why.](https://dhanushnehru.medium.com/the-nsa-says-switch-your-encryption-now-nobody-will-say-exactly-why-a5fd15092124?source=rss-8b835baaf548------2)
 - [Why WhatsApp Won’t Let You Pick “3 Days” for Disappearing Messages](https://dhanushnehru.medium.com/why-whatsapp-wont-let-you-pick-3-days-for-disappearing-messages-0e091e875188?source=rss-8b835baaf548------2)
 - [10 Tech Interview Questions You’ll Face in the AI Era &lpar;and How to Answer Them&rpar;](https://blog.developersglobal.got-a.page/10-tech-interview-questions-youll-face-in-the-ai-era-and-how-to-answer-them-b1410c208bcb?source=rss-8b835baaf548------2)
 - [Stop Throwing AI at Security Alerts. Map the Workflow First.](https://dhanushnehru.medium.com/stop-throwing-ai-at-security-alerts-map-the-workflow-first-febfd13d482d?source=rss-8b835baaf548------2)
@@ -107,7 +108,6 @@
 - [The AI Security Roadmap: What Actually Matters &lpar;and What to Skip&rpar;](https://blog.developersglobal.got-a.page/the-ai-security-roadmap-what-actually-matters-and-what-to-skip-ef4f53af1f57?source=rss-8b835baaf548------2)
 - [Certifications Are Dead in the AI Era. Here’s What Actually Gets You Hired Now.](https://dhanushnehru.medium.com/certifications-are-dead-in-the-ai-era-heres-what-actually-gets-you-hired-now-0426402d109b?source=rss-8b835baaf548------2)
 - [The $6.3 Billion DevOps Laptop: Inside the Massive Binance Security Breach](https://dhanushnehru.medium.com/the-6-3-billion-devops-laptop-inside-the-massive-binance-security-breach-8f9c9bda5251?source=rss-8b835baaf548------2)
-- [Anthropic Replaced Git With Scion. Here’s What Every Dev Team Should Learn From It](https://dhanushnehru.medium.com/anthropic-replaced-git-with-scion-heres-what-every-dev-team-should-learn-from-it-275b001259ec?source=rss-8b835baaf548------2)
 <!-- MEDIUM-BLOG-LIST:END -->
 
 <!--
