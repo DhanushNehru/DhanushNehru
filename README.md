@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=eXhms9gBktk"><img width="140px" src="https://i.ytimg.com/vi/eXhms9gBktk/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/uqgq0WcosFo"><img width="140px" src="https://i.ytimg.com/vi/uqgq0WcosFo/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/uqgq0WcosFo">Movie Hacker vs Real Hacker 😂👇🏻 #cybersecurity #shorts</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=eXhms9gBktk"><img width="140px" src="https://i.ytimg.com/vi/eXhms9gBktk/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=eXhms9gBktk">7 Signs Cybersecurity Is NOT for You</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/IRG8G6ZwrJA"><img width="140px" src="https://i.ytimg.com/vi/IRG8G6ZwrJA/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/IRG8G6ZwrJA">I Practiced Hacking for 500 Days 👇 #cybersecurity</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/shorts/gVn1P7G7wSw">Did AI break encryption? 8 tech giants just agreed 👇</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0kg13J0k4OE"><img width="140px" src="https://i.ytimg.com/vi/0kg13J0k4OE/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0kg13J0k4OE">Did AI Just Break Encryption? What Anthropic Actually Found</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=opfv6IKvjxE"><img width="140px" src="https://i.ytimg.com/vi/opfv6IKvjxE/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=opfv6IKvjxE">I Practiced Hacking Every Day. Here&#39;s What Actually Worked</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
