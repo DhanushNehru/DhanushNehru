@@ -98,6 +98,7 @@
 <!-- HASHNODE-BLOG-LIST:END -->
 
 <!-- MEDIUM-BLOG-LIST:START -->
+- [Hackers Are Using AI. Now Governments Are Hiring AI Defenders.](https://dhanushnehru.medium.com/hackers-are-using-ai-now-governments-are-hiring-ai-defenders-5c1bc51b190b?source=rss-8b835baaf548------2)
 - [AI Agents Took Over Security Work at Perplexity. The Humans Got Promoted.](https://dhanushnehru.medium.com/ai-agents-took-over-security-work-at-perplexity-the-humans-got-promoted-9400b5cebff6?source=rss-8b835baaf548------2)
 - [The NSA Says Switch Your Encryption Now. Nobody Will Say Exactly Why.](https://dhanushnehru.medium.com/the-nsa-says-switch-your-encryption-now-nobody-will-say-exactly-why-a5fd15092124?source=rss-8b835baaf548------2)
 - [Why WhatsApp Won’t Let You Pick “3 Days” for Disappearing Messages](https://dhanushnehru.medium.com/why-whatsapp-wont-let-you-pick-3-days-for-disappearing-messages-0e091e875188?source=rss-8b835baaf548------2)
@@ -107,7 +108,6 @@
 - [MCP vs UTCP Explained Simply: Which One Should Your AI Agent Use?](https://medium.com/humanai/mcp-vs-utcp-explained-simply-which-one-should-your-ai-agent-use-9d8b5095f4b8?source=rss-8b835baaf548------2)
 - [RIP Frontend Developer &lpar;the Job That Taught Millions to Code&rpar;: Why the Future Belongs to Interface…](https://dhanushnehru.medium.com/rip-frontend-developer-the-job-that-taught-millions-to-code-why-the-future-belongs-to-interface-5ce4aa0a8488?source=rss-8b835baaf548------2)
 - [The AI Security Roadmap: What Actually Matters &lpar;and What to Skip&rpar;](https://blog.developersglobal.got-a.page/the-ai-security-roadmap-what-actually-matters-and-what-to-skip-ef4f53af1f57?source=rss-8b835baaf548------2)
-- [Certifications Are Dead in the AI Era. Here’s What Actually Gets You Hired Now.](https://dhanushnehru.medium.com/certifications-are-dead-in-the-ai-era-heres-what-actually-gets-you-hired-now-0426402d109b?source=rss-8b835baaf548------2)
 <!-- MEDIUM-BLOG-LIST:END -->
 
 <!--
