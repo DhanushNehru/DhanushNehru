@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/sKbLN-UdR18"><img width="140px" src="https://i.ytimg.com/vi/sKbLN-UdR18/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=6m57Cv2kWOU"><img width="140px" src="https://i.ytimg.com/vi/6m57Cv2kWOU/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=6m57Cv2kWOU">Cybersecurity Predictions for 2027 &lpar;AI Already Escaped&rpar;</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/sKbLN-UdR18"><img width="140px" src="https://i.ytimg.com/vi/sKbLN-UdR18/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/sKbLN-UdR18">Which Sign Are You? 😬 Cybersecurity Isn&#39;t for Everyone 👇 #cybersecurity #shorts</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/uqgq0WcosFo"><img width="140px" src="https://i.ytimg.com/vi/uqgq0WcosFo/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/uqgq0WcosFo">Movie Hacker vs Real Hacker 😂👇🏻 #cybersecurity #shorts</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/watch?v=eXhms9gBktk">7 Signs Cybersecurity Is NOT for You</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/IRG8G6ZwrJA"><img width="140px" src="https://i.ytimg.com/vi/IRG8G6ZwrJA/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/IRG8G6ZwrJA">I Practiced Hacking for 500 Days 👇 #cybersecurity</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/gVn1P7G7wSw"><img width="140px" src="https://i.ytimg.com/vi/gVn1P7G7wSw/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/gVn1P7G7wSw">Did AI break encryption? 8 tech giants just agreed 👇</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
