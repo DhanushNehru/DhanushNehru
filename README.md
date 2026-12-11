@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/OKNw76f4LxI"><img width="140px" src="https://i.ytimg.com/vi/OKNw76f4LxI/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/wO_g5Uj1bfg"><img width="140px" src="https://i.ytimg.com/vi/wO_g5Uj1bfg/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/wO_g5Uj1bfg">Does Your Family Have a Code Word? You Need One Now 📞😨</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/OKNw76f4LxI"><img width="140px" src="https://i.ytimg.com/vi/OKNw76f4LxI/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/OKNw76f4LxI">This Chatbot Sold a Brand New Car for $1 🚗👇 #cybersecurity #shorts</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6m57Cv2kWOU"><img width="140px" src="https://i.ytimg.com/vi/6m57Cv2kWOU/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6m57Cv2kWOU">Cybersecurity Predictions for 2027 &lpar;AI Already Escaped&rpar;</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/shorts/sKbLN-UdR18">Which Sign Are You? 😬 Cybersecurity Isn&#39;t for Everyone 👇 #cybersecurity #shorts</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/uqgq0WcosFo"><img width="140px" src="https://i.ytimg.com/vi/uqgq0WcosFo/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/uqgq0WcosFo">Movie Hacker vs Real Hacker 😂👇🏻 #cybersecurity #shorts</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=eXhms9gBktk"><img width="140px" src="https://i.ytimg.com/vi/eXhms9gBktk/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=eXhms9gBktk">7 Signs Cybersecurity Is NOT for You</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
