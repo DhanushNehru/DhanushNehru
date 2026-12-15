@@ -98,6 +98,8 @@
 <!-- HASHNODE-BLOG-LIST:END -->
 
 <!-- MEDIUM-BLOG-LIST:START -->
+- [Cyberattacks Will Happen Every Week Now. 7 Security Rules That Will Never Expire.](https://dhanushnehru.medium.com/cyberattacks-will-happen-every-week-now-7-security-rules-that-will-never-expire-44763bc6351e?source=rss-8b835baaf548------2)
+- [Only Passkeys, Zero Trust and Fast Patching Will Survive AI. Burn the Rest of Your Security.](https://dhanushnehru.medium.com/only-passkeys-zero-trust-and-fast-patching-will-survive-ai-burn-the-rest-of-your-security-f14a0ba1ae3c?source=rss-8b835baaf548------2)
 - [Hackers Are Using AI. Now Governments Are Hiring AI Defenders.](https://dhanushnehru.medium.com/hackers-are-using-ai-now-governments-are-hiring-ai-defenders-5c1bc51b190b?source=rss-8b835baaf548------2)
 - [AI Agents Took Over Security Work at Perplexity. The Humans Got Promoted.](https://dhanushnehru.medium.com/ai-agents-took-over-security-work-at-perplexity-the-humans-got-promoted-9400b5cebff6?source=rss-8b835baaf548------2)
 - [The NSA Says Switch Your Encryption Now. Nobody Will Say Exactly Why.](https://dhanushnehru.medium.com/the-nsa-says-switch-your-encryption-now-nobody-will-say-exactly-why-a5fd15092124?source=rss-8b835baaf548------2)
@@ -106,8 +108,6 @@
 - [Stop Throwing AI at Security Alerts. Map the Workflow First.](https://dhanushnehru.medium.com/stop-throwing-ai-at-security-alerts-map-the-workflow-first-febfd13d482d?source=rss-8b835baaf548------2)
 - [10 AI Terms You Keep Hearing but Nobody Explains Properly](https://dhanushnehru.medium.com/10-ai-terms-you-keep-hearing-but-nobody-explains-properly-7cc6291734f7?source=rss-8b835baaf548------2)
 - [MCP vs UTCP Explained Simply: Which One Should Your AI Agent Use?](https://medium.com/humanai/mcp-vs-utcp-explained-simply-which-one-should-your-ai-agent-use-9d8b5095f4b8?source=rss-8b835baaf548------2)
-- [RIP Frontend Developer &lpar;the Job That Taught Millions to Code&rpar;: Why the Future Belongs to Interface…](https://dhanushnehru.medium.com/rip-frontend-developer-the-job-that-taught-millions-to-code-why-the-future-belongs-to-interface-5ce4aa0a8488?source=rss-8b835baaf548------2)
-- [The AI Security Roadmap: What Actually Matters &lpar;and What to Skip&rpar;](https://blog.developersglobal.got-a.page/the-ai-security-roadmap-what-actually-matters-and-what-to-skip-ef4f53af1f57?source=rss-8b835baaf548------2)
 <!-- MEDIUM-BLOG-LIST:END -->
 
 <!--
