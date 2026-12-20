@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/U0Yxlm_GFAs"><img width="140px" src="https://i.ytimg.com/vi/U0Yxlm_GFAs/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/MFT1WMFt_CA"><img width="140px" src="https://i.ytimg.com/vi/MFT1WMFt_CA/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/MFT1WMFt_CA">One Tap on YES Let a Hacker Into Uber 😳</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/U0Yxlm_GFAs"><img width="140px" src="https://i.ytimg.com/vi/U0Yxlm_GFAs/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/U0Yxlm_GFAs">They Stole a YouTube Channel Without the Password 😳👇</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/y5dtO6xFplg"><img width="140px" src="https://i.ytimg.com/vi/y5dtO6xFplg/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/y5dtO6xFplg">One Phone Call Cost MGM $100 Million 😳👇</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/watch?v=LZIwbe6lLxk">What the World Chess Champion Taught Me About Hacking</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/PoG4nboEsgk"><img width="140px" src="https://i.ytimg.com/vi/PoG4nboEsgk/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/PoG4nboEsgk">Your Password Might Last 2 Seconds 😳 👇</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ptwmR8J6MNA"><img width="140px" src="https://i.ytimg.com/vi/ptwmR8J6MNA/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ptwmR8J6MNA">How Hackers Actually Steal Passwords &lpar;and Why Passkeys Stop Them&rpar;</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
