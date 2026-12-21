@@ -98,6 +98,7 @@
 <!-- HASHNODE-BLOG-LIST:END -->
 
 <!-- MEDIUM-BLOG-LIST:START -->
+- [The New Physics of Cybersecurity: 5 Laws AI Just Broke](https://dhanushnehru.medium.com/the-new-physics-of-cybersecurity-5-laws-ai-just-broke-b92dbf57b709?source=rss-8b835baaf548------2)
 - [Cyberattacks Will Happen Every Week Now. 7 Security Rules That Will Never Expire.](https://dhanushnehru.medium.com/cyberattacks-will-happen-every-week-now-7-security-rules-that-will-never-expire-44763bc6351e?source=rss-8b835baaf548------2)
 - [Only Passkeys, Zero Trust and Fast Patching Will Survive AI. Burn the Rest of Your Security.](https://dhanushnehru.medium.com/only-passkeys-zero-trust-and-fast-patching-will-survive-ai-burn-the-rest-of-your-security-f14a0ba1ae3c?source=rss-8b835baaf548------2)
 - [Hackers Are Using AI. Now Governments Are Hiring AI Defenders.](https://dhanushnehru.medium.com/hackers-are-using-ai-now-governments-are-hiring-ai-defenders-5c1bc51b190b?source=rss-8b835baaf548------2)
@@ -107,7 +108,6 @@
 - [10 Tech Interview Questions You’ll Face in the AI Era &lpar;and How to Answer Them&rpar;](https://blog.developersglobal.got-a.page/10-tech-interview-questions-youll-face-in-the-ai-era-and-how-to-answer-them-b1410c208bcb?source=rss-8b835baaf548------2)
 - [Stop Throwing AI at Security Alerts. Map the Workflow First.](https://dhanushnehru.medium.com/stop-throwing-ai-at-security-alerts-map-the-workflow-first-febfd13d482d?source=rss-8b835baaf548------2)
 - [10 AI Terms You Keep Hearing but Nobody Explains Properly](https://dhanushnehru.medium.com/10-ai-terms-you-keep-hearing-but-nobody-explains-properly-7cc6291734f7?source=rss-8b835baaf548------2)
-- [MCP vs UTCP Explained Simply: Which One Should Your AI Agent Use?](https://medium.com/humanai/mcp-vs-utcp-explained-simply-which-one-should-your-ai-agent-use-9d8b5095f4b8?source=rss-8b835baaf548------2)
 <!-- MEDIUM-BLOG-LIST:END -->
 
 <!--
