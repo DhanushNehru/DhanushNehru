@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/EQ3rALclpfo"><img width="140px" src="https://i.ytimg.com/vi/EQ3rALclpfo/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/JuGx0JzVd5A"><img width="140px" src="https://i.ytimg.com/vi/JuGx0JzVd5A/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/JuGx0JzVd5A">Why Does a Torch App Want Your Location? #cybersecurity</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/EQ3rALclpfo"><img width="140px" src="https://i.ytimg.com/vi/EQ3rALclpfo/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/EQ3rALclpfo">Her Selfie Gave Away Her Home 😳 #cybersecurity</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=oJbecwsZ47o"><img width="140px" src="https://i.ytimg.com/vi/oJbecwsZ47o/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=oJbecwsZ47o">Every Way You&#39;re Being Tracked Online, Explained in 20 Minutes</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/shorts/MFT1WMFt_CA">One Tap on YES Let a Hacker Into Uber 😳</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/U0Yxlm_GFAs"><img width="140px" src="https://i.ytimg.com/vi/U0Yxlm_GFAs/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/U0Yxlm_GFAs">They Stole a YouTube Channel Without the Password 😳👇</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/y5dtO6xFplg"><img width="140px" src="https://i.ytimg.com/vi/y5dtO6xFplg/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/y5dtO6xFplg">One Phone Call Cost MGM $100 Million 😳👇</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
