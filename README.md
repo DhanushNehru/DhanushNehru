@@ -137,16 +137,16 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/JuGx0JzVd5A"><img width="140px" src="https://i.ytimg.com/vi/JuGx0JzVd5A/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/JuGx0JzVd5A">Why Does a Torch App Want Your Location? #cybersecurity</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/EQ3rALclpfo"><img width="140px" src="https://i.ytimg.com/vi/EQ3rALclpfo/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/EQ3rALclpfo">Her Selfie Gave Away Her Home 😳 #cybersecurity</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=oJbecwsZ47o"><img width="140px" src="https://i.ytimg.com/vi/oJbecwsZ47o/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=oJbecwsZ47o">Every Way You&#39;re Being Tracked Online, Explained in 20 Minutes</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/MFT1WMFt_CA"><img width="140px" src="https://i.ytimg.com/vi/MFT1WMFt_CA/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/MFT1WMFt_CA">One Tap on YES Let a Hacker Into Uber 😳</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/U0Yxlm_GFAs"><img width="140px" src="https://i.ytimg.com/vi/U0Yxlm_GFAs/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/U0Yxlm_GFAs">They Stole a YouTube Channel Without the Password 😳👇</a><br/></td></tr>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=Y4eRC1coxYg"><img width="140px" src="https://i.ytimg.com/vi/Y4eRC1coxYg/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Y4eRC1coxYg">TryHackMe Advent of Cyber 2026 Day 24</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=JAlytiCPV_g"><img width="140px" src="https://i.ytimg.com/vi/JAlytiCPV_g/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=JAlytiCPV_g">TryHackMe Advent of Cyber 2026 Day 23</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=qq9ppbJf-ck"><img width="140px" src="https://i.ytimg.com/vi/qq9ppbJf-ck/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=qq9ppbJf-ck">TryHackMe Advent of Cyber 2026 Day 22</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Ay2iVTS9FTc"><img width="140px" src="https://i.ytimg.com/vi/Ay2iVTS9FTc/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Ay2iVTS9FTc">TryHackMe Advent of Cyber 2026 Day 21</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=-lnnlS2BWLI"><img width="140px" src="https://i.ytimg.com/vi/-lnnlS2BWLI/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=-lnnlS2BWLI">TryHackMe Advent of Cyber 2026 Day 20</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
