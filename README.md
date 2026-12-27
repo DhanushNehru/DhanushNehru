@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=StLSkI3KbKw"><img width="140px" src="https://i.ytimg.com/vi/StLSkI3KbKw/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/R2I_1wwIU54"><img width="140px" src="https://i.ytimg.com/vi/R2I_1wwIU54/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/R2I_1wwIU54">Your Photos Don&#39;t Go to Space 😳👇🏻 #internet</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=StLSkI3KbKw"><img width="140px" src="https://i.ytimg.com/vi/StLSkI3KbKw/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=StLSkI3KbKw">give me 20 minutes and you&#39;ll understand 25 networking concepts</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Y4eRC1coxYg"><img width="140px" src="https://i.ytimg.com/vi/Y4eRC1coxYg/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Y4eRC1coxYg">TryHackMe Advent of Cyber 2026 Day 24</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/watch?v=JAlytiCPV_g">TryHackMe Advent of Cyber 2026 Day 23</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=qq9ppbJf-ck"><img width="140px" src="https://i.ytimg.com/vi/qq9ppbJf-ck/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=qq9ppbJf-ck">TryHackMe Advent of Cyber 2026 Day 22</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Ay2iVTS9FTc"><img width="140px" src="https://i.ytimg.com/vi/Ay2iVTS9FTc/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Ay2iVTS9FTc">TryHackMe Advent of Cyber 2026 Day 21</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
