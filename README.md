@@ -137,16 +137,16 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/R2I_1wwIU54"><img width="140px" src="https://i.ytimg.com/vi/R2I_1wwIU54/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/R2I_1wwIU54">Your Photos Don&#39;t Go to Space 😳👇🏻 #internet</a><br/></td></tr>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/jQZhXyQgGuY"><img width="140px" src="https://i.ytimg.com/vi/jQZhXyQgGuY/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/jQZhXyQgGuY">he noticed a 0.5 second delay and saved the internet</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/dCJwrm-g_C4"><img width="140px" src="https://i.ytimg.com/vi/dCJwrm-g_C4/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/dCJwrm-g_C4">this grandma turned off a country&#39;s internet 😳 #cybersecurity</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/ClgG1eQWrkQ"><img width="140px" src="https://i.ytimg.com/vi/ClgG1eQWrkQ/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/ClgG1eQWrkQ">Full Wi-Fi But No Internet? Do This First 😳 #cybersecurity</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/R2I_1wwIU54"><img width="140px" src="https://i.ytimg.com/vi/R2I_1wwIU54/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/R2I_1wwIU54">Your Photos Don&#39;t Go to Space 😳👇🏻 #cybersecurity</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=StLSkI3KbKw"><img width="140px" src="https://i.ytimg.com/vi/StLSkI3KbKw/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=StLSkI3KbKw">give me 20 minutes and you&#39;ll understand 25 networking concepts</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Y4eRC1coxYg"><img width="140px" src="https://i.ytimg.com/vi/Y4eRC1coxYg/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Y4eRC1coxYg">TryHackMe Advent of Cyber 2026 Day 24</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=JAlytiCPV_g"><img width="140px" src="https://i.ytimg.com/vi/JAlytiCPV_g/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=JAlytiCPV_g">TryHackMe Advent of Cyber 2026 Day 23</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=qq9ppbJf-ck"><img width="140px" src="https://i.ytimg.com/vi/qq9ppbJf-ck/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=qq9ppbJf-ck">TryHackMe Advent of Cyber 2026 Day 22</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
