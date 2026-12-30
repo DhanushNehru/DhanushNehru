@@ -137,7 +137,9 @@
 
 ### 🎥 [Latest YouTube Videos](https://youtube.com/@dhanushnehru?sub_confirmation=1)
 <table>
-<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/shorts/56yIqvXDjFo"><img width="140px" src="https://i.ytimg.com/vi/56yIqvXDjFo/mqdefault.jpg"></a></td>
+<!-- YOUTUBE-VIDEOS-LIST:START --><tr><td><a href="https://www.youtube.com/watch?v=TyyyKgL9HII"><img width="140px" src="https://i.ytimg.com/vi/TyyyKgL9HII/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=TyyyKgL9HII">How $10 Million Left a Bank in 4 Days. Is Yours Safe?</a><br/></td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/56yIqvXDjFo"><img width="140px" src="https://i.ytimg.com/vi/56yIqvXDjFo/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/56yIqvXDjFo">he stopped a global cyber attack for $10</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/jQZhXyQgGuY"><img width="140px" src="https://i.ytimg.com/vi/jQZhXyQgGuY/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/jQZhXyQgGuY">he noticed a 0.5 second delay and saved the internet</a><br/></td></tr>
@@ -145,8 +147,6 @@
 <td><a href="https://www.youtube.com/shorts/dCJwrm-g_C4">this grandma turned off a country&#39;s internet 😳 #cybersecurity</a><br/></td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/ClgG1eQWrkQ"><img width="140px" src="https://i.ytimg.com/vi/ClgG1eQWrkQ/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/ClgG1eQWrkQ">Full Wi-Fi But No Internet? Do This First 😳 #cybersecurity</a><br/></td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/R2I_1wwIU54"><img width="140px" src="https://i.ytimg.com/vi/R2I_1wwIU54/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/R2I_1wwIU54">Your Photos Don&#39;t Go to Space 😳👇🏻 #cybersecurity</a><br/></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
