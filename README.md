@@ -98,6 +98,7 @@
 <!-- HASHNODE-BLOG-LIST:END -->
 
 <!-- MEDIUM-BLOG-LIST:START -->
+- [Dev Retro 2026: Journey in review](https://dhanushnehru.medium.com/dev-retro-2026-journey-in-review-12b1ed2771b5?source=rss-8b835baaf548------2)
 - [Your AI Agent Can Leak Your Data. Here’s How It Happens and How to Stop It.](https://dhanushnehru.medium.com/your-ai-agent-can-leak-your-data-heres-how-it-happens-and-how-to-stop-it-23dfa70f2823?source=rss-8b835baaf548------2)
 - [Two AI Agents Just Got Married. Here’s What It Really Means.](https://dhanushnehru.medium.com/two-ai-agents-just-got-married-heres-what-it-really-means-2805e6649e77?source=rss-8b835baaf548------2)
 - [The New Physics of Cybersecurity: 5 Laws AI Just Broke](https://dhanushnehru.medium.com/the-new-physics-of-cybersecurity-5-laws-ai-just-broke-b92dbf57b709?source=rss-8b835baaf548------2)
@@ -107,7 +108,6 @@
 - [AI Agents Took Over Security Work at Perplexity. The Humans Got Promoted.](https://dhanushnehru.medium.com/ai-agents-took-over-security-work-at-perplexity-the-humans-got-promoted-9400b5cebff6?source=rss-8b835baaf548------2)
 - [The NSA Says Switch Your Encryption Now. Nobody Will Say Exactly Why.](https://dhanushnehru.medium.com/the-nsa-says-switch-your-encryption-now-nobody-will-say-exactly-why-a5fd15092124?source=rss-8b835baaf548------2)
 - [Why WhatsApp Won’t Let You Pick “3 Days” for Disappearing Messages](https://dhanushnehru.medium.com/why-whatsapp-wont-let-you-pick-3-days-for-disappearing-messages-0e091e875188?source=rss-8b835baaf548------2)
-- [10 Tech Interview Questions You’ll Face in the AI Era &lpar;and How to Answer Them&rpar;](https://blog.developersglobal.got-a.page/10-tech-interview-questions-youll-face-in-the-ai-era-and-how-to-answer-them-b1410c208bcb?source=rss-8b835baaf548------2)
 <!-- MEDIUM-BLOG-LIST:END -->
 
 <!--
